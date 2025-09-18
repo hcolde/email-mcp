@@ -73,7 +73,7 @@ IMAP_SECURE=true
 可使用 CLI 工具快速注册：
 
 ```bash
-claude mcp add email-mcp --scope local \
+claude mcp add email-mcp --scope user \
   -e SMTP_HOST=smtp.example.com \
   -e SMTP_PORT=587 \
   -e SMTP_USER=bot@example.com \

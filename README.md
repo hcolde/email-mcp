@@ -75,7 +75,7 @@ Below are quick-start snippets for three popular MCP clients. These examples ass
 Claude stores MCP configuration in JSON. The simplest approach is the CLI helper:
 
 ```bash
-claude mcp add email-mcp --scope local \
+claude mcp add email-mcp --scope user \
   -e SMTP_HOST=smtp.example.com \
   -e SMTP_PORT=587 \
   -e SMTP_USER=bot@example.com \
